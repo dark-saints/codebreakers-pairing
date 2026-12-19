@@ -1,0 +1,10 @@
+{
+  "name": "Codebreakers Pairing Hub",
+  "description": "Codebreakers WhatsApp pairing hub.",
+  "repository": "https://github.com/dark-saints/codebreakers-pairing",
+  "keywords": ["whatsapp", "pairing", "codebreakers"],
+  "stack": "heroku-24",
+  "buildpacks": [
+    { "url": "heroku/nodejs" }
+  ]
+}
